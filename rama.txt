@@ -1,0 +1,37 @@
+![Image](https://images.openai.com/static-rsc-4/cSEQOTNu33q0ckwDz-JurebAay_QwL3NnHnl7UKYR7BdxkPRZbey3bAS7RT5zia2XAh_Xod6YlFvn4Kk78CfjeFSq3hgLtaIbmwrfXQ0i49YOcE8B295x62a_A9hI1FgvhKIlnMpSdnU8BN7mCcxcpJ4Uvzf5_qbTIKoUvO-_oU9lkjhBCvTeC8qzzM9RcuO?purpose=fullsize)
+
+![Image](https://images.openai.com/static-rsc-4/7SC4Y8aPtEV6ktxYOV6kV0TsSJSLczPTfqERvEHAQ-kWiA-nEzezTJIIe3JXP1PFqeLCez1fz7iVqFOqURf6461J3DaBcmCC_SZwXX1PkTB9tUWziXRbqgiLjUNy97r33MB9_zw2Lcq0TXtNYq_0lz992puRZQXylqeP7wsKZLkqSN1gnCT-ciPI_lbOkUqE?purpose=fullsize)
+
+![Image](https://images.openai.com/static-rsc-4/BSlRhWHm9KErA1kFcWIG8ifAlxK164c6DR-Gc0mXcldl5tbqGuc28VFX351jM44Gc2ka8FrNlzz50XInLag6R1VQeWKiBbQ_Jj7xPnC0PFESd-DtxenbFrvDFJ4U59k6esbPrz_HfiCMJny84p5e0jvbECsbyHBAu-uHkdCgXMWxutBsxlZF_2otPfjn9f4w?purpose=fullsize)
+
+![Image](https://images.openai.com/static-rsc-4/V5pVfoxJCCgSN68XQPrXc-NLid77yh3uJSSm1P90Q2s15Q6sXK1JSr3aZmPlg8nsuN8GwSYpxSG-0tbaVbuFYgBx0ODSMFsO-uLIkYtkyuMvtxhN1CsAgDcPR42LXwDmd4MIJRp700afQeNQ-IKjzC2CriDvz-3oTAtiiW-cFHdKR65i0GDGohgHL9tXqli2?purpose=fullsize)
+
+![Image](https://images.openai.com/static-rsc-4/HRwOaOm1ayRI_TWKjrf5B9KN8f4vCs8dzvFTM1DfkSWcrmRYvbRdWjsQj_idYyOP4aGuAzFMi6-fJPFXLsXPZo0QhViZ0fKyG8NgB_90c-6tNSCS5AO40fWMW4r30Ix_5xj5iCDB0gVa0M410qHTkmxA1sbTh3IOKSTRJxIDC_gmfG6WVY7w7aZQDIyT5YbM?purpose=fullsize)
+
+## Notepad++
+
+Notepad++ is a free, open-source text and source code editor for Microsoft Windows. Known for its lightweight design and powerful features, it supports dozens of programming languages and is widely used by developers, system administrators, and technical writers. Its focus on speed, extensibility, and open development has made it a staple alternative to the default Windows Notepad.
+
+### Key facts
+
+* **Initial release:** 2003
+* **Developer:** Don Ho
+* **Written in:** C++ with Win32 API and Scintilla
+* **License:** GNU General Public License (GPL)
+* **Platform:** Microsoft Windows
+
+### Features and capabilities
+
+Notepad++ offers syntax highlighting, code folding, and multi-document tabbed editing for a variety of programming and markup languages. Its plugin system allows users to extend functionality, from FTP integration to advanced text manipulation. It supports macros, customizable themes, and keyboard shortcuts, catering to both casual text editing and complex software development.
+
+### Interface and usability
+
+The interface combines simplicity with flexibility. Users can open multiple files in tabs, compare documents side-by-side, and perform powerful search-and-replace operations with regular expressions. Its low memory footprint and fast load times make it effective for editing large files, while adjustable settings let users tailor the environment to their workflow.
+
+### Development and community
+
+Maintained on GitHub, Notepad++ has an active user and developer community that contributes plugins, translations, and feature enhancements. It is also known for its adherence to free software principles and periodic releases that keep it secure and compatible with modern Windows systems.
+
+### Impact and adoption
+
+Widely adopted across IT and programming circles, Notepad++ is praised for balancing power and simplicity without commercial licensing fees. It remains a popular tool for quick code edits, configuration file maintenance, and as a learning platform for new programmers.
